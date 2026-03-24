@@ -1,0 +1,102 @@
+.login-page {
+  min-height: 100vh;
+  background: url('https://assets.nflxext.com/ffe/siteui/vlv3/9d3533b2-0e2b-40b2-95a2-d07769afcd09/web/BR-pt-20250113-TRIFECTA-perspective_037ea13e-0da7-4d1c-a8a7-6ee8f4e8e2a9_large.jpg') center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.login-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+
+.login-nav {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  padding: 20px 40px;
+}
+
+.login-logo {
+  color: #e50914;
+  font-size: 2.5rem;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  position: relative;
+  z-index: 1;
+}
+
+.login-box {
+  background: rgba(0,0,0,0.75);
+  border-radius: 8px;
+  padding: 48px 56px;
+  width: 100%;
+  max-width: 440px;
+  position: relative;
+  z-index: 1;
+}
+
+.login-box h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 28px;
+  color: #fff;
+}
+
+.login-box input {
+  width: 100%;
+  background: #333;
+  border: none;
+  border-radius: 4px;
+  padding: 16px;
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 16px;
+  outline: none;
+  transition: background 0.2s;
+}
+
+.login-box input:focus { background: #454545; }
+.login-box input::placeholder { color: #aaa; }
+
+.login-box button {
+  width: 100%;
+  background: #e50914;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+
+.login-box button:hover { background: #c40812; }
+
+.login-erro {
+  color: #e87c03;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+  background: rgba(232,124,3,0.1);
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.login-dica {
+  color: #aaa;
+  font-size: 0.82rem;
+  margin-top: 20px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.login-dica strong { color: #fff; }
+
+@media (max-width: 600px) {
+  .login-box { padding: 32px 24px; margin: 0 16px; }
+} 
